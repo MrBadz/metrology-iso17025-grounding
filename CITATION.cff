@@ -34,4 +34,4 @@ abstract: >-
   30.0% to 83.1% (Wilcoxon p < 0.001).
 repository-code: "https://github.com/MrBadz/metrology-iso17025-grounding"
 url: "https://github.com/MrBadz/metrology-iso17025-grounding"
-# doi: "10.5281/zenodo.XXXXXXX"   # TODO: fill after the Zenodo release mints the DOI
+doi: "10.5281/zenodo.20916963"

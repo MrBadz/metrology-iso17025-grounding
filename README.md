@@ -1,5 +1,7 @@
 # Grounding Small Local LLMs for ISO/IEC 17025 Metrology Consulting
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20916963.svg)](https://doi.org/10.5281/zenodo.20916963)
+
 A reproducible benchmark and a reusable domain-knowledge "skill" for reducing
 hallucination when small, locally-deployed language models answer **ISO/IEC
 17025:2017** laboratory-accreditation and metrology questions.
@@ -117,6 +119,6 @@ If you use this benchmark or skill, please cite it (see [`CITATION.cff`](CITATIO
 
 > Narin Chanthawong. (2026). *Grounding Small Local LLMs for ISO/IEC 17025
 > Metrology Consulting* (Version 1.0.0) [Data set and software]. National
-> Institute of Metrology (Thailand). https://doi.org/XX.XXXX/zenodo.XXXXXXX
+> Institute of Metrology (Thailand). https://doi.org/10.5281/zenodo.20916963
 
 _(The DOI is assigned automatically when you publish the G
