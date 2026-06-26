@@ -1,0 +1,18 @@
+{
+  "timestamp": "20260619_083719",
+  "chat_model": "qwen2.5-7b",
+  "run_tag": "rep2",
+  "embed_model": "text-embedding-bge-m3",
+  "n_ctx": 4096,
+  "token_budget": 1143,
+  "temperature": 0.0,
+  "seed": 0,
+  "top_p": 1.0,
+  "top_k": 1,
+  "conditions": [
+    "C2H"
+  ],
+  "n_questions": 30,
+  "raw_collection": "index_raw",
+  "lm_studio": "http://127.0.0.1:1234/v1"
+}

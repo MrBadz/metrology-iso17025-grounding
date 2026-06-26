@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+title: >-
+  Grounding Small Local LLMs for ISO/IEC 17025 Metrology Consulting:
+  A skill file and reproducible hallucination benchmark
+message: "If you use this software or dataset, please cite it as below."
+type: software
+authors:
+  - given-names: Narin
+    family-names: Chanthawong
+    orcid: "https://orcid.org/0009-0006-8586-5055"
+    email: narin@nimt.or.th
+    affiliation: National Institute of Metrology (Thailand) (NIMT)
+version: 1.0.0
+date-released: "2026-06-26"
+license: MIT
+license-url: "https://opensource.org/licenses/MIT"
+# Code is MIT; documentation, data, prompts, skill files, and results are CC BY 4.0.
+keywords:
+  - ISO/IEC 17025
+  - metrology
+  - measurement uncertainty
+  - large language models
+  - hallucination
+  - retrieval-augmented generation
+  - local LLM
+  - benchmark
+abstract: >-
+  A reproducible benchmark and reusable domain-knowledge skill file for reducing
+  hallucination when small, locally-deployed language models answer ISO/IEC
+  17025:2017 laboratory-accreditation and metrology questions. Includes a
+  30-question / 5-category benchmark with a verified answer key, condition prompts,
+  raw model outputs across four small local models, a RAG/evaluation pipeline, and
+  scored results. Injecting a ~900-token grounding block raised mean accuracy from
+  30.0% to 83.1% (Wilcoxon p < 0.001).
+# repository-code: "https://github.com/<user>/metrology-iso17025-grounding"   # TODO
+# doi: "10.5281/zenodo.XXXXXXX"                                               # TODO after Zenodo release

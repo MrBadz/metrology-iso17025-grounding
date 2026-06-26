@@ -1,0 +1,29 @@
+# --- Source vault (copyrighted standards + curated wiki — supply your own) ---
+vault/
+scripts/vault/
+
+# --- Derived retrieval artifacts (regenerate with build_index.py) ---
+scripts/index/
+*.npz
+index_*.jsonl
+
+# --- Raw per-run outputs (kept out of VCS; scored CSVs in results/ are committed) ---
+run_*.jsonl
+results/run_*.jsonl
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.
+
+# --- Forthcoming studies (Study 2-5): not part of the Study-1 release ---
+scripts/data/
+scripts/combined_runner.py
