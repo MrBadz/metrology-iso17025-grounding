@@ -33,15 +33,31 @@ so it shifts absolute scores up without changing relative comparisons.
 | ChatGPT ↔ author (prior) | 69% | 94% | 0.60 | 0.84 | 0.86 |
 | Automated ↔ author (prior) | 60% | 88% | 0.49 | 0.81 | 0.85 |
 
-**Fleiss' κ (all four raters, unweighted) = 0.38** (moderate). Unweighted κ is depressed by the independent
-expert's uniform leniency; the quadratic-weighted κ (0.71–0.77) and Spearman ρ (0.71–0.83) show the
-ranking agreement that the paper's conclusions actually depend on.
+**Fleiss' κ (all four raters, unweighted) = 0.38** (moderate). This figure is **depressed by the statistic,
+not by genuine disagreement**: unweighted κ gives no credit for the off-by-one differences that the
+graders' uniform leniency produces on an ordinal 0–4 rubric. The ordinal-appropriate, multi-rater
+statistics are strong:
+
+| Multi-rater statistic | value |
+|---|---|
+| Fleiss' κ (unweighted) | 0.38 |
+| **Mean pairwise quadratic-weighted κ** | **0.77** |
+| ICC(A,1) — absolute agreement, single rater | 0.77 |
+| **ICC(A,k) — absolute agreement, 4-rater mean** | **0.93** |
+| ICC(C,1) — consistency, single rater | 0.78 |
+| **ICC(C,k) — consistency, 4-rater mean** | **0.94** |
+
+A variance decomposition confirms the interpretation: the between-rater variance (mean-square columns =
+6.04) is an order of magnitude larger than the residual (0.52), i.e. the disagreement is a **systematic
+leniency offset**, not noise — the four graders rank the answers the same way, differing only in absolute
+generosity. The quadratic-weighted pairwise κ (0.71–0.77) and Spearman ρ (0.71–0.83, condition-ranking
+ρ = 1.00) show the ranking agreement that the paper's conclusions actually depend on.
 
 ## The conclusion survives the independent grader
 
 Mean score /4 by condition, per grader:
 
-| Condition | Automated | ChatGPT | Narin (author) | **Independent ** | n |
+| Condition | Automated | ChatGPT | Narin (author) | **Independent (KM1)** | n |
 |---|---|---|---|---|---|
 | C0 baseline | 1.56 | 1.18 | 0.89 | 1.49 | 39 |
 | **C1 skill** | **3.17** | **2.83** | **3.08** | **3.58** | 12 |
