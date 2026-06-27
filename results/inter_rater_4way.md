@@ -34,24 +34,29 @@ so it shifts absolute scores up without changing relative comparisons.
 | Automated ↔ author (prior) | 60% | 88% | 0.49 | 0.81 | 0.85 |
 
 **Fleiss' κ (all four raters, unweighted) = 0.38** (moderate). This figure is **depressed by the statistic,
-not by genuine disagreement**: unweighted κ gives no credit for the off-by-one differences that the
-graders' uniform leniency produces on an ordinal 0–4 rubric. The ordinal-appropriate, multi-rater
-statistics are strong:
+not by genuine disagreement**: unweighted κ treats the 0–4 scale as *nominal* and gives no credit for the
+off-by-one differences that the graders' uniform leniency produces. The **ordinal / rank-based** statistics
+— the same family as the Wilcoxon signed-rank test used in the main analysis — are strong:
 
-| Multi-rater statistic | value |
+| Multi-rater statistic (ordinal / rank-based) | value |
 |---|---|
-| Fleiss' κ (unweighted) | 0.38 |
+| Spearman ρ — condition ranking (independent vs author) | 1.00 |
+| Spearman ρ — item-level, pairwise range | 0.71–0.86 |
+| **Kendall's W — rank concordance (4 raters, tie-corrected)** | **0.85** |
 | **Mean pairwise quadratic-weighted κ** | **0.77** |
-| ICC(A,1) — absolute agreement, single rater | 0.77 |
-| **ICC(A,k) — absolute agreement, 4-rater mean** | **0.93** |
-| ICC(C,1) — consistency, single rater | 0.78 |
-| **ICC(C,k) — consistency, 4-rater mean** | **0.94** |
+| Mean pairwise linear-weighted κ | 0.62 |
+| Fleiss' κ (unweighted — treats the scale as nominal) | 0.38 |
 
 A variance decomposition confirms the interpretation: the between-rater variance (mean-square columns =
-6.04) is an order of magnitude larger than the residual (0.52), i.e. the disagreement is a **systematic
-leniency offset**, not noise — the four graders rank the answers the same way, differing only in absolute
-generosity. The quadratic-weighted pairwise κ (0.71–0.77) and Spearman ρ (0.71–0.83, condition-ranking
-ρ = 1.00) show the ranking agreement that the paper's conclusions actually depend on.
+6.04) is an order of magnitude larger than the residual (0.52) — the disagreement is a **systematic
+leniency offset**, not noise. The four graders rank the answers the same way, differing only in absolute
+generosity.
+
+> _Note on scale._ The statistics above are ordinal/rank-based, consistent with treating the rubric as
+> ordinal (and with the Wilcoxon main analysis). For reference only, the **interval-scale** intraclass
+> correlation — which assumes the 0–4 points are equally spaced — is also high (ICC(A,k) = 0.93,
+> ICC(C,k) = 0.94); we do not rely on it because that equal-spacing assumption is inconsistent with the
+> ordinal treatment.
 
 ## The conclusion survives the independent grader
 
